@@ -6,6 +6,9 @@
 *{box-sizing:border-box}body{font:17px/1.58 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:var(--ink);margin:auto;max-width:46rem;padding:2rem 1.35rem}
 nav,footer{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}nav a:first-child{display:flex;align-items:center;margin-right:auto;font-weight:700;color:inherit;text-decoration:none;gap:.45rem}
 a{color:var(--link);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+.download{display:inline-flex;align-items:center;gap:.55rem;margin:.75rem 0 .25rem;padding:.64rem 1rem;border-radius:.8rem;background:#065cc9;color:white;font-weight:650;text-decoration:none}
+.download:hover{background:#004ba9}.download:focus-visible{outline:3px solid var(--link);outline-offset:4px}
+.version{font-size:.91rem;margin:.3rem 0 1.5rem}
 h1,h2{line-height:1.14;text-wrap:balance}h1{font-size:clamp(2.2rem,6vw,3.4rem);letter-spacing:-.045em;margin:2.4rem 0 .8rem}
 h2{font-size:1.35rem;margin:2rem 0 .6rem;letter-spacing:-.025em}p{margin:.65rem 0}aside{background:var(--pale);padding:1rem 1.3rem;border-radius:1rem;margin-top:1.6rem}
 aside h2{margin-top:.4rem}footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding:1rem 0;font-size:.9rem}kbd{white-space:nowrap;font:inherit;font-weight:600}
@@ -15,12 +18,17 @@ aside h2{margin-top:.4rem}footer{border-top:1px solid var(--rule);margin-top:2.5
 <main>
 <h1>MacSnip support</h1>
 <p>Take a screenshot, mark it up and paste it into your next message. MacSnip runs on macOS 14 or later.</p>
+<a class="download" href="https://github.com/GreyManSoftware/macsnip-support/releases/download/v1.0.1/MacSnip-1.0.1.dmg"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download MacSnip for Mac</a>
+<p class="version">Free · Version 1.0.1 · Apple silicon and Intel · <a href="https://github.com/GreyManSoftware/macsnip-support/releases/tag/v1.0.1">Release notes</a></p>
+<p>Open the downloaded disk image and drag MacSnip into Applications. Eject the disk image, then open MacSnip from Applications.</p>
 <h2>Take your first snip</h2>
 <p>Choose <strong>New</strong> and drag across the area you want. Hold Space while dragging to move the selection. Press Escape to start over. Release the mouse to open the preview in the editor.</p>
 <p>For a window or a whole display, use the mode menu. The timer gives you time to open menus before capture.</p>
 <h2>Set up a shortcut</h2>
 <p>Choose <strong>Use ⌘⇧S</strong> to capture an area from any app. If you need that shortcut for Save As, open MacSnip’s settings and change or clear it. The built-in <kbd>⌘⇧4</kbd> still works.</p>
 <p>Closing the window keeps MacSnip in the menu bar. Choose the camera icon to reopen it. Enable launch at login in settings to keep the shortcut available after a restart.</p>
+<p>In version 1.0.1, the area shortcut freezes the displays before you drag. To use a timer instead, select a delay and click <strong>New</strong>.</p>
+<p>To use the shortcut after quitting, enable <strong>Keep shortcut after Quit</strong> in version 1.0.1. A small listener stays running until MacSnip reopens. To disable it, open MacSnip and turn this setting off.</p>
 <h2>Draw and hold</h2>
 <p>Use the Pen to draw a circle or an arrow in one stroke. For a two-stroke arrow, draw a line and a V in either order. Place the point of the V at one end of the line. At the end of the last stroke, keep pressing for about half a second. When the shape snaps, drag to resize it, then release. To keep your freehand stroke, release before the pause. Escape cancels the stroke. Draw and hold is on by default. You can turn it off in Settings.</p>
 <h2>Copy, save or both</h2>
